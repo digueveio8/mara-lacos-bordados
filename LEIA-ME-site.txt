@@ -1,0 +1,25 @@
+MARA — LAÇOS & BORDADOS
+
+Arquivos do site
+- index.html: página pública
+- painel.html: painel para preparar fotos da galeria
+- galeria.json: catálogo de fotos usado pela página pública
+- assets-web: logo e fotos otimizados que acompanham a página publicada
+
+Para editar nomes e descrições
+- index.html: comentário “NOMES DOS BORDADOS/PEÇAS”, acima dos cartões da galeria.
+- galeria.json: altere title e description de cada item; esse arquivo alimenta a galeria quando publicada.
+- painel.html: campo “Nome da peça” e comentário “NOMES INICIAIS DAS PEÇAS”.
+- painel.html: a categoria “Acessórios” também pode ser escolhida para novas peças.
+
+WhatsApp
+O botão de encomenda já está configurado para +55 53 9168-8395.
+
+Fotos da galeria
+1. Abra painel.html no navegador.
+2. Escolha a foto, escreva o nome e selecione Laços ou Bordados.
+3. Adicione todas as peças e clique em “Baixar galeria.json”.
+4. Substitua o galeria.json do site pelo arquivo baixado e publique a atualização.
+
+O painel ajuda a montar o catálogo, mas não envia arquivos ao site hospedado sozinho.
+
