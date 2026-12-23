@@ -1,0 +1,1365 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4ee">
+  <meta name="description"
+    content="Laços e bordados feitos à mão com carinho. Conheça o trabalho da Mara e encomende uma peça especial.">
+  <title>Mara — Laços &amp; Bordados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f8f4ee;
+      --white: #fffdfa;
+      --ink: #342c28;
+      --muted: #786e67;
+      --red: #a83e3b;
+      --red-dark: #87312f;
+      --rose: #ead4ce;
+      --line: #e8dfd6;
+      --green: #72785d;
+      --shadow: 0 20px 55px #4c332010
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font: inherit
+    }
+
+    .wrap {
+      width: min(1160px, calc(100% - 48px));
+      margin: auto
+    }
+
+    .topline {
+      height: 7px;
+      background: linear-gradient(90deg, #a83e3b 0 33%, #d8b9a6 33% 66%, #f2eae1 66%)
+    }
+
+    header {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #e6ddd4;
+      background: #f8f4eedb;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      backdrop-filter: blur(12px)
+    }
+
+    header > .wrap {
+      width: min(1160px, calc(100% - 48px))
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      background: var(--red);
+      color: #fff;
+      border-radius: 50% 50% 46% 46%;
+      font-family: 'Playfair Display', serif;
+      font-size: 22px
+    }
+
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit }
+
+    .art-card > img { display: block; width: 100%; height: 100%; object-fit: cover }
+
+    .brand-name {
+      font: 600 20px 'Playfair Display', serif;
+      letter-spacing: .1px
+    }
+
+    .brand-name small {
+      display: block;
+      font: 600 9px 'DM Sans', sans-serif;
+      letter-spacing: 2.3px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 3px
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #625852
+    }
+
+    nav a:hover {
+      color: var(--red)
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: var(--red);
+      color: #fff;
+      padding: 14px 21px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      transition: .2s;
+      box-shadow: 0 7px 18px #a83e3b25
+    }
+
+    .btn:hover {
+      background: var(--red-dark);
+      transform: translateY(-2px)
+    }
+
+    .btn.light {
+      background: var(--white);
+      color: var(--red);
+      box-shadow: none;
+      border: 1px solid #ead8d1
+    }
+
+    .btn.small {
+      padding: 11px 17px
+    }
+
+    .hero {
+      padding: 70px 0 74px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .hero:before {
+      content: '';
+      position: absolute;
+      width: 430px;
+      height: 430px;
+      border-radius: 50%;
+      background: #ead7c975;
+      right: -100px;
+      top: 8px;
+      filter: blur(1px)
+    }
+
+    .hero:after {
+      content: '✳';
+      position: absolute;
+      right: 6%;
+      top: 35px;
+      color: #b47d68;
+      font-size: 37px;
+      opacity: .55
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.03fr .97fr;
+      gap: 70px;
+      align-items: center;
+      position: relative
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--red);
+      font-weight: 700;
+      letter-spacing: 2.1px;
+      text-transform: uppercase;
+      font-size: 10px
+    }
+
+    .eyebrow:before {
+      content: '';
+      width: 27px;
+      height: 1px;
+      background: var(--red)
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0
+    }
+
+    h1 {
+      font: 500 clamp(46px, 6vw, 76px)/1.07 'Playfair Display', serif;
+      letter-spacing: -2.4px;
+      margin: 19px 0 20px;
+      max-width: 600px
+    }
+
+    h1 em {
+      color: var(--red);
+      font-weight: 500
+    }
+
+    .hero-copy {
+      max-width: 460px;
+      color: #71665f;
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 29px
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .little-note {
+      margin-top: 23px;
+      color: #8b8077;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    .little-note span {
+      color: #a47d5c;
+      font-size: 15px
+    }
+
+    .art {
+      height: 440px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .art-halo {
+      position: absolute;
+      width: 365px;
+      height: 365px;
+      border-radius: 50%;
+      background: #ead9cb;
+      right: 15px;
+      top: 34px
+    }
+
+    .art-card {
+      position: absolute;
+      background: #fffdfa;
+      border: 8px solid #fffdfa;
+      box-shadow: var(--shadow);
+      overflow: hidden
+    }
+
+    .art-card.main {
+      width: 285px;
+      height: 355px;
+      right: 81px;
+      top: 40px;
+      transform: rotate(3deg);
+      border-radius: 150px 150px 16px 16px
+    }
+
+    .art-card.small-one {
+      width: 150px;
+      height: 174px;
+      left: 18px;
+      bottom: 35px;
+      transform: rotate(-8deg);
+      border-radius: 80px 80px 13px 13px;
+      z-index: 2
+    }
+
+    .art-card.small-two {
+      width: 134px;
+      height: 152px;
+      right: -5px;
+      bottom: 47px;
+      transform: rotate(7deg);
+      border-radius: 70px 70px 13px 13px;
+      z-index: 2
+    }
+
+    .craft-scene {
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(145deg, #f3e5d8, #d9b9a4)
+    }
+
+    .craft-scene:after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 32%, #fff7 0 2%, transparent 58%), linear-gradient(135deg, transparent 55%, #a83e3b12)
+    }
+
+    .fabric {
+      position: absolute;
+      inset: 17% 12% 8%;
+      border-radius: 48% 48% 8px 8px;
+      background: repeating-linear-gradient(0deg, #fff8 0 1px, transparent 1px 5px), #f8f1e9;
+      box-shadow: 0 7px 20px #5a382326
+    }
+
+    .main-bow {
+      position: absolute;
+      z-index: 1;
+      left: 50%;
+      top: 42%;
+      width: 160px;
+      height: 120px;
+      transform: translate(-50%, -50%);
+      filter: drop-shadow(0 8px 7px #69342d38)
+    }
+
+    .loop {
+      position: absolute;
+      width: 72px;
+      height: 90px;
+      top: 6px;
+      background: #a83e3b;
+      border: 2px solid #87312f
+    }
+
+    .loop.l {
+      left: 10px;
+      border-radius: 75% 12% 65% 20%;
+      transform: rotate(-22deg)
+    }
+
+    .loop.r {
+      right: 10px;
+      border-radius: 12% 75% 20% 65%;
+      transform: rotate(22deg)
+    }
+
+    .knot {
+      position: absolute;
+      z-index: 2;
+      width: 35px;
+      height: 47px;
+      left: 63px;
+      top: 33px;
+      background: #bd6359;
+      border-radius: 8px 8px 13px 13px;
+      transform: rotate(45deg);
+      box-shadow: inset 0 0 0 1px #ffffff39
+    }
+
+    .tail {
+      position: absolute;
+      z-index: 0;
+      width: 37px;
+      height: 54px;
+      top: 67px;
+      background: #923532;
+      clip-path: polygon(0 0, 100% 0, 82% 100%, 50% 82%, 18% 100%)
+    }
+
+    .tail.t1 {
+      left: 34px;
+      transform: rotate(10deg)
+    }
+
+    .tail.t2 {
+      right: 34px;
+      transform: rotate(-10deg)
+    }
+
+    .art-flowers {
+      position: absolute;
+      bottom: 10%;
+      left: 12%;
+      font-size: 56px;
+      color: #a83e3b;
+      z-index: 1;
+      opacity: .9
+    }
+
+    .stitch {
+      position: absolute;
+      z-index: 1;
+      left: 50%;
+      top: 56%;
+      transform: translateX(-50%);
+      font: italic 17px 'Playfair Display', serif;
+      color: #9b645a;
+      white-space: nowrap
+    }
+
+    .card-bow {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font-size: 73px;
+      color: #a83e3b;
+      text-shadow: 0 8px 12px #59372b30
+    }
+
+    .card-embroidery {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font: italic 21px 'Playfair Display', serif;
+      color: #a35a4d
+    }
+
+    .card-embroidery b {
+      font-size: 40px;
+      color: #7c795d;
+      display: block;
+      text-align: center;
+      margin-bottom: 8px
+    }
+
+    .proof {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: #fffaf5
+    }
+
+    .proof-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 20px 0
+    }
+
+    .proof-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border-right: 1px solid var(--line);
+      font-size: 12px;
+      color: #6c625b
+    }
+
+    .proof-item:last-child {
+      border: 0
+    }
+
+    .proof-icon {
+      font-size: 21px;
+      color: var(--red)
+    }
+
+    .proof-item strong {
+      display: block;
+      color: var(--ink);
+      font-size: 13px;
+      margin-bottom: 3px
+    }
+
+    section {
+      scroll-margin-top: 90px
+    }
+
+    .gallery {
+      padding: 93px 0 100px;
+      background: radial-gradient(ellipse at 50% 0, #f0e1d8 0, transparent 48%)
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      margin-bottom: 31px
+    }
+
+    .section-head h2,
+    .about h2 {
+      font: 500 clamp(34px, 4vw, 47px)/1.14 'Playfair Display', serif;
+      letter-spacing: -1px;
+      margin: 12px 0 0
+    }
+
+    .section-head p {
+      max-width: 350px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 3px
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 27px
+    }
+
+    .filter {
+      border: 1px solid #e6d9cf;
+      background: #fffaf5;
+      color: #756a63;
+      border-radius: 30px;
+      padding: 11px 18px;
+      min-height: 42px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s, color .2s, border-color .2s, transform .2s, box-shadow .2s
+    }
+
+    .filter.active,
+    .filter:hover {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+      box-shadow: 0 5px 13px #a83e3b24
+    }
+
+    .filter:hover { transform: translateY(-1px) }
+    .filter:focus-visible { outline: 3px solid #c99083; outline-offset: 3px }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 19px
+    }
+
+    .product {
+      background: var(--white);
+      border: 1px solid #eee4db;
+      border-radius: 17px;
+      padding: 11px;
+      box-shadow: 0 7px 22px #573a2410;
+      transition: transform .25s, box-shadow .25s, border-color .25s
+    }
+
+    .product:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 35px #573a241b;
+      border-color: #ddc9bc
+    }
+
+    .product[hidden] {
+      display: none
+    }
+
+    .product-image {
+      aspect-ratio: 4 / 5;
+      height: auto;
+      position: relative;
+      border-radius: 11px;
+      overflow: hidden;
+      background: #ead8ca
+    }
+
+    .product-image:before {
+      content: '';
+      position: absolute;
+      width: 150px;
+      height: 190px;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -48%);
+      background: repeating-linear-gradient(0deg, #fff6 0 1px, transparent 1px 5px), #f8f0e8;
+      border-radius: 80px 80px 10px 10px;
+      box-shadow: 0 8px 20px #62452a20
+    }
+
+    .product-image:after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 35%, #fff5, transparent 55%)
+    }
+
+    .product-image.uploaded { background: #f1e8df }
+
+    .product-image.uploaded:before,
+    .product-image.uploaded:after { display: none }
+
+    .product-image.uploaded img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform .35s ease
+    }
+
+    .product:hover .product-image.uploaded img { transform: scale(1.04) }
+
+    .product-image.rose {
+      background: linear-gradient(135deg, #ead6d1, #d9b5ad)
+    }
+
+    .product-image.linen {
+      background: linear-gradient(135deg, #e5ddc8, #c5b99d)
+    }
+
+    .product-image.cream {
+      background: linear-gradient(135deg, #eee3d5, #d6bca7)
+    }
+
+    .product-image.red {
+      background: linear-gradient(135deg, #ead6ce, #c99083)
+    }
+
+    .product-image.sage {
+      background: linear-gradient(135deg, #e2dfd0, #b7b99e)
+    }
+
+    .product-image.white {
+      background: linear-gradient(135deg, #eee8de, #d2c6b7)
+    }
+
+    .visual-bow {
+      position: absolute;
+      z-index: 1;
+      left: 50%;
+      top: 46%;
+      transform: translate(-50%, -50%);
+      font-size: 90px;
+      line-height: 1;
+      color: var(--red);
+      filter: drop-shadow(0 9px 6px #64362e38)
+    }
+
+    .visual-bow.pink {
+      color: #bd7773
+    }
+
+    .visual-bow.sage {
+      color: #788066
+    }
+
+    .visual-text {
+      position: absolute;
+      z-index: 1;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font: italic 25px 'Playfair Display', serif;
+      color: #96574f;
+      text-align: center;
+      white-space: nowrap
+    }
+
+    .visual-text small {
+      display: block;
+      font: 600 8px 'DM Sans', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-top: 8px;
+      color: #887b70
+    }
+
+    .badge {
+      position: absolute;
+      z-index: 2;
+      top: 12px;
+      left: 12px;
+      background: #fffaf3e8;
+      border-radius: 20px;
+      padding: 7px 10px;
+      color: #76645a;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .5px;
+      box-shadow: 0 3px 10px #342c2812
+    }
+
+    .product-info {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 5px 5px
+    }
+
+    .product-info h3 {
+      font: 600 17px 'Playfair Display', serif;
+      margin: 0 0 4px
+    }
+
+    .product-info p {
+      font-size: 10px;
+      color: #91867d;
+      margin: 0
+    }
+
+    .product-arrow {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #f6eee8;
+      color: var(--red);
+      font-size: 15px
+    }
+
+    .about {
+      padding: 76px 0;
+      background: #efe7de
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      gap: 68px;
+      align-items: center
+    }
+
+    .about-art {
+      height: 330px;
+      border-radius: 180px 180px 14px 14px;
+      background: #dbc4b3;
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      place-items: center
+    }
+
+    .about-art:before {
+      content: '';
+      position: absolute;
+      width: 210px;
+      height: 240px;
+      border-radius: 110px 110px 10px 10px;
+      background: #f9f2ea;
+      bottom: -20px;
+      box-shadow: 0 12px 24px #54362224
+    }
+
+    .about-art span {
+      position: relative;
+      z-index: 1;
+      font-size: 145px;
+      color: #a83e3b;
+      filter: drop-shadow(0 8px 7px #51291f35)
+    }
+
+    .about-art img { position: relative; z-index: 1; width: 78%; height: 78%; object-fit: cover; border-radius: 50%; mix-blend-mode: multiply }
+
+    .about h2 {
+      margin: 13px 0 17px
+    }
+
+    .about-copy {
+      font-size: 14px;
+      line-height: 1.85;
+      color: #71665f;
+      max-width: 480px
+    }
+
+    .signature {
+      font: italic 22px 'Playfair Display', serif;
+      color: var(--red);
+      margin: 24px 0 0
+    }
+
+    .about .eyebrow {
+      color: #8b6254
+    }
+
+    .about .eyebrow:before {
+      background: #8b6254
+    }
+
+    .cta {
+      padding: 80px 0
+    }
+
+    .cta-box {
+      position: relative;
+      overflow: hidden;
+      background: var(--red);
+      color: #fff;
+      border-radius: 16px;
+      padding: 45px 55px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px
+    }
+
+    .cta-box:after {
+      content: '✿';
+      position: absolute;
+      font-size: 180px;
+      right: 35%;
+      top: -62px;
+      color: #ffffff12
+    }
+
+    .cta-copy {
+      position: relative;
+      z-index: 1
+    }
+
+    .cta-copy .eyebrow {
+      color: #f4c8bd
+    }
+
+    .cta-copy .eyebrow:before {
+      background: #f4c8bd
+    }
+
+    .cta h2 {
+      font: 500 36px 'Playfair Display', serif;
+      margin: 12px 0 8px
+    }
+
+    .cta p {
+      color: #f4deda;
+      font-size: 13px;
+      margin: 0
+    }
+
+    .cta .btn {
+      background: #fffaf4;
+      color: var(--red);
+      position: relative;
+      z-index: 1;
+      white-space: nowrap;
+      box-shadow: none
+    }
+
+    .footer {
+      border-top: 1px solid var(--line);
+      padding: 26px 0;
+      color: #8a7e75;
+      font-size: 10px
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .footer .brand {
+      color: var(--ink)
+    }
+
+    .footer .brand-mark {
+      width: 32px;
+      height: 32px;
+      font-size: 16px
+    }
+
+    .footer .brand-name {
+      font-size: 16px
+    }
+
+    .footer .brand-name small {
+      font-size: 7px
+    }
+
+    .footer-note {
+      display: flex;
+      align-items: center;
+      gap: 6px
+    }
+
+    .footer-note span {
+      color: var(--red)
+    }
+
+    .panel-link {
+      color: #8a7e75;
+      text-decoration: underline;
+      text-decoration-color: #d7c4b7;
+      text-underline-offset: 3px
+    }
+
+    .panel-link:hover { color: var(--red) }
+
+    @media(max-width:850px) {
+      .hero-grid {
+        gap: 20px
+      }
+
+      .art {
+        transform: scale(.9);
+        margin-left: -20px
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .about-grid {
+        gap: 38px
+      }
+
+      .product-image { aspect-ratio: 4 / 5 }
+    }
+
+    @media(max-width:620px) {
+      .wrap {
+        width: min(100% - 34px, 480px)
+      }
+
+      header > .wrap {
+        width: min(100% - 34px, 480px)
+      }
+
+      header {
+        height: 70px
+      }
+
+      .brand-name {
+        font-size: 17px
+      }
+
+      nav {
+        gap: 12px
+      }
+
+      nav>a:first-child {
+        display: none
+      }
+
+      nav .btn {
+        font-size: 11px;
+        padding: 10px 13px
+      }
+
+      .hero {
+        padding: 38px 0 44px
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 0
+      }
+
+      .hero-copy {
+        max-width: 100%;
+        margin-bottom: 22px
+      }
+
+      .hero-copy {
+        font-size: 14px
+      }
+
+      .hero h1 {
+        font-size: clamp(42px, 12vw, 53px);
+        letter-spacing: -1.8px
+      }
+
+      .art {
+        height: 330px;
+        width: 100%;
+        margin: 18px auto -12px
+      }
+
+      .art-halo {
+        width: 280px;
+        height: 280px;
+        right: calc(50% - 140px);
+        top: 24px
+      }
+
+      .art-card.main {
+        width: 210px;
+        height: 300px;
+        right: calc(50% - 105px);
+        top: 0
+      }
+
+      .art-card.small-one {
+        width: 112px;
+        height: 132px;
+        left: 2%;
+        bottom: 10px
+      }
+
+      .art-card.small-two {
+        width: 102px;
+        height: 118px;
+        right: 1%;
+        bottom: 14px
+      }
+
+      .proof-row {
+        padding: 15px 0
+      }
+
+      .proof-item {
+        padding: 0 6px;
+        gap: 6px;
+        font-size: 9px;
+        align-items: flex-start
+      }
+
+      .proof-item strong {
+        font-size: 10px
+      }
+
+      .proof-icon {
+        font-size: 15px
+      }
+
+      .gallery {
+        padding: 68px 0
+      }
+
+      .section-head {
+        display: block
+      }
+
+      .section-head p {
+        margin-top: 13px
+      }
+
+      .grid {
+        gap: 11px
+      }
+
+      .product {
+        padding: 7px
+      }
+
+      .product-image { aspect-ratio: 4 / 5 }
+
+      .visual-bow {
+        font-size: 64px
+      }
+
+      .product-info h3 {
+        font-size: 14px;
+        line-height: 1.2
+      }
+
+      .product-info p {
+        font-size: 10px;
+        line-height: 1.45
+      }
+
+      .product-info {
+        padding: 11px 2px 3px
+      }
+
+      .product-arrow {
+        width: 27px;
+        height: 27px
+      }
+
+      .filters { gap: 7px; margin-bottom: 20px }
+      .filter { white-space: nowrap; padding: 10px 13px; min-height: 40px; font-size: 11px }
+
+      .about {
+        padding: 55px 0
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 28px
+      }
+
+      .about-art {
+        height: 265px;
+        max-width: 380px;
+        width: 100%;
+        margin: auto
+      }
+
+      .about-art span {
+        font-size: 120px
+      }
+
+      .about h2 {
+        font-size: 38px
+      }
+
+      .cta {
+        padding: 55px 0
+      }
+
+      .cta-box {
+        padding: 31px 25px;
+        display: block
+      }
+
+      .cta h2 {
+        font-size: 31px
+      }
+
+      .cta .btn {
+        margin-top: 22px
+      }
+
+      .footer-row {
+        gap: 15px;
+        flex-wrap: wrap
+      }
+
+      .footer-note {
+        width: 100%
+      }
+
+      .footer-row > span:nth-child(2) { display: none }
+
+      .product-image { aspect-ratio: 4 / 5 }
+
+      .hero-actions .btn { min-height: 48px }
+    }
+
+    @media(max-width:380px) {
+      .hero h1 {
+        font-size: clamp(38px, 11vw, 44px);
+        letter-spacing: -1.5px
+      }
+
+      .brand-name {
+        font-size: 15px
+      }
+
+      nav {
+        gap: 6px
+      }
+
+      .grid {
+        grid-template-columns: 1fr
+      }
+
+      .product-image {
+        aspect-ratio: 4 / 5
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between">
+      <a class="brand" href="#inicio" aria-label="Mara Laços e Bordados, início"><span class="brand-mark"><img src="assets-web/mara-logo.jpg" alt=""></span><span
+          class="brand-name">Mara<small>Laços &amp; Bordados</small></span></a>
+      <nav aria-label="Navegação principal"><a href="#galeria">Galeria</a><a href="#sobre">Nossa história</a><a
+          class="btn small order-link" href="#" target="_blank" rel="noopener">Peça o seu <span
+            aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">feito à mão, com carinho</div>
+          <h1>Pequenos detalhes,<br><em>grandes encantos.</em></h1>
+          <p class="hero-copy">Laços delicados e bordados especiais, feitos um a um para celebrar momentos que merecem
+            ficar para sempre.</p>
+          <div class="hero-actions"><a class="btn" href="#galeria">Ver a galeria <span aria-hidden="true">↓</span></a><a
+              class="btn light order-link" href="#" target="_blank" rel="noopener">Encomendar pelo WhatsApp <span
+                aria-hidden="true">↗</span></a></div>
+          <div class="little-note"><span>✿</span> Cada peça é única — feita especialmente para você.</div>
+        </div>
+        <div class="art" aria-label="Peças artesanais da Mara">
+          <div class="art-halo"></div>
+          <div class="art-card main"><img src="assets-web/laco-bordado.jpg" alt="Laço terracota bordado à mão"></div>
+          <div class="art-card small-one"><img src="assets-web/presilhas-florais.jpg" alt="Presilhas decoradas com flores bordadas"></div>
+          <div class="art-card small-two"><img src="assets-web/bordado-nossa-senhora.jpg" alt="Bordado artesanal de Nossa Senhora"></div>
+        </div>
+      </div>
+    </section>
+    <div class="proof">
+      <div class="wrap proof-row">
+        <div class="proof-item"><span class="proof-icon">✧</span>
+          <div><strong>Feito à mão</strong>com todo carinho</div>
+        </div>
+        <div class="proof-item"><span class="proof-icon">♡</span>
+          <div><strong>Do seu jeitinho</strong>personalizado para você</div>
+        </div>
+        <div class="proof-item"><span class="proof-icon">✿</span>
+          <div><strong>Peças únicas</strong>para guardar na memória</div>
+        </div>
+      </div>
+    </div>
+    <section class="gallery" id="galeria">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">um pouquinho do nosso trabalho</div>
+            <h2>Feito com amor,<br>para encantar.</h2>
+          </div>
+          <p>Explore algumas criações. Gostou de uma ideia? Chame a Mara e vamos criar uma peça especial para você.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar galeria">
+          <button class="filter active" data-filter="todos" aria-pressed="true">Tudo</button>
+          <button class="filter" data-filter="lacos" aria-pressed="false">Laços</button>
+          <button class="filter" data-filter="bordados" aria-pressed="false">Bordados</button>
+          <button class="filter" data-filter="acessorios" aria-pressed="false">Acessórios</button>
+        </div>
+        <div class="grid">
+          <!-- NOMES DOS BORDADOS/PEÇAS: edite os textos dos <h3> e <p> nos cartões abaixo. No catálogo hospedado, edite também title/description em galeria.json. -->
+          <article class="product" data-kind="lacos">
+            <div class="product-image uploaded"><img src="assets-web/laco-azul.jpg" alt="Laço azul marinho bordado em cabelo" loading="lazy" decoding="async"><span class="badge">LAÇO BORDADO</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Laço de pontas</h3>
+                <p>Bordado com pequenas rosas e muito carinho</p>
+              </div><span class="product-arrow">↗</span>
+            </div>
+          </article>
+          <article class="product" data-kind="bordados">
+            <div class="product-image uploaded"><img src="assets-web/bordado-nossa-senhora.jpg" alt="Bastidor com bordado de Nossa Senhora e flores" loading="lazy" decoding="async"><span class="badge">BORDADO À MÃO</span></div>
+            <div class="product-info">
+              <div>
+                <h3>Rogai por nós</h3>
+                <p>Bastidor bordado com carinho</p>
+              </div><span class="product-arrow">↗</span>
+            </div>
+          </article>
+          <article class="product" data-kind="lacos">
+            <div class="product-image uploaded"><img src="assets-web/laco-bordado.jpg" alt="Laço terracota com flores bordadas à mão" loading="lazy" decoding="async"><span class="badge">FEITO À MÃO</span></div>
+            <div class="product-info">
+              <div>
+                <h3>Laço de pontas terracota</h3>
+                <p>Bordado com carinho para você</p>
+              </div><span class="product-arrow">↗</span>
+            </div>
+          </article>
+          <article class="product" data-kind="lacos">
+            <div class="product-image uploaded"><img src="assets-web/laco-nome.jpg" alt="Laço branco com nome e letras bordadas" loading="lazy" decoding="async"><span class="badge">PERSONALIZADO</span></div>
+            <div class="product-info">
+              <div>
+                <h3>Laço com nome</h3>
+                <p>Personalizado para presentear alguém especial</p>
+              </div><span class="product-arrow">↗</span>
+            </div>
+          </article>
+          <article class="product" data-kind="acessorios">
+            <div class="product-image uploaded"><img src="assets-web/presilhas-florais.jpg" alt="Presilhas verdes decoradas com flores bordadas" loading="lazy" decoding="async"><span class="badge">DETALHES FLORAIS</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Tic tac de flores</h3>
+                <p>Flores e pérolas bordadas à mão</p>
+              </div><span class="product-arrow">↗</span>
+            </div>
+          </article>
+          <article class="product" data-kind="acessorios">
+            <div class="product-image uploaded"><img src="assets-web/alpargatas-personalizadas.jpg" alt="Alpargatas com bordados florais em várias cores" loading="lazy" decoding="async"><span class="badge">PERSONALIZADAS</span></div>
+            <div class="product-info">
+              <div>
+                <h3>Alpargatas personalizadas</h3>
+                <p>Bordados florais para deixar cada passo especial</p>
+              </div><span class="product-arrow">↗</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="sobre">
+      <div class="wrap about-grid">
+        <div class="about-art"><img src="assets-web/mara-logo.jpg" alt="Logo bordado da Mara Laços e Bordados"></div>
+        <div>
+          <div class="eyebrow">feito por mãos e coração</div>
+          <h2>Oi, eu sou a Mara!</h2>
+          <p class="about-copy">Cada laço e cada bordado nasce de um cuidado especial. Gosto de transformar tecidos,
+            linhas e fitas em presentes cheios de significado — peças feitas com calma, carinho e atenção a cada
+            detalhe.</p>
+          <p class="about-copy">Se você imaginou uma cor, um nome ou um detalhe especial, me conta. Vou adorar criar
+            junto com você!</p>
+          <div class="signature">Com carinho, Mara ♡</div>
+        </div>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="wrap">
+        <div class="cta-box">
+          <div class="cta-copy">
+            <div class="eyebrow">sua próxima peça favorita</div>
+            <h2>Vamos criar algo especial?</h2>
+            <p>Me conte sua ideia e peça seu laço ou bordado pelo WhatsApp.</p>
+          </div><a class="btn order-link" href="#" target="_blank" rel="noopener">Falar com a Mara <span
+              aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+      <div class="wrap footer-row"><a class="brand" href="#inicio"><span class="brand-mark">M</span><span
+          class="brand-name">Mara<small>Laços &amp; Bordados</small></span></a><span>Peças feitas à mão, com carinho em
+        cada detalhe.</span><span class="footer-note"><a class="panel-link" href="painel.html">Área da Mara</a><span>♡</span> Feito com amor</span></div>
+  </footer>
+  <script>
+    // WhatsApp comercial da Mara: +55 (53) 9168-8395
+    const whatsapp = '555391688395';
+    const mensagem = encodeURIComponent('Oi, Mara! Vi seu site e gostaria de fazer uma encomenda.');
+    document.querySelectorAll('.order-link').forEach(link => link.href = `https://wa.me/${whatsapp}?text=${mensagem}`);
+    document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
+      document.querySelector('.filter.active')?.classList.remove('active');
+      button.classList.add('active');
+      document.querySelectorAll('.filter').forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+      document.querySelectorAll('.product').forEach(card => card.hidden = button.dataset.filter !== 'todos' && card.dataset.kind !== button.dataset.filter);
+    }));
+
+    // Quando existir um catálogo exportado pelo painel, ele substitui os cartões de demonstração.
+    fetch('./galeria.json').then(response => response.ok ? response.json() : null).then(catalog => {
+      if (!catalog || !Array.isArray(catalog.items) || catalog.items.length === 0) return;
+      const grid = document.querySelector('.grid');
+      grid.replaceChildren();
+      catalog.items.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'product';
+        card.dataset.kind = item.kind;
+        const photo = document.createElement('div');
+        photo.className = 'product-image uploaded';
+        const img = document.createElement('img');
+        img.src = item.image;
+        img.alt = item.title;
+        img.loading = 'lazy';
+        const badge = document.createElement('span');
+        badge.className = 'badge';
+        badge.textContent = item.kind === 'lacos' ? 'LAÇO' : item.kind === 'bordados' ? 'BORDADO À MÃO' : 'ACESSÓRIO';
+        photo.append(img, badge);
+        const info = document.createElement('div');
+        info.className = 'product-info';
+        const copy = document.createElement('div');
+        const title = document.createElement('h3'); title.textContent = item.title;
+        const description = document.createElement('p'); description.textContent = item.description || '';
+        copy.append(title, description);
+        const arrow = document.createElement('span'); arrow.className = 'product-arrow'; arrow.textContent = '↗';
+        info.append(copy, arrow); card.append(photo, info); grid.append(card);
+      });
+    }).catch(() => {});
+  </script>
+</body>
+
+</html>
+
