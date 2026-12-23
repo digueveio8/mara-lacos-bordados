@@ -85,18 +85,21 @@
     }
 
     .brand-mark {
-      width: 42px;
-      height: 42px;
+      width: 58px;
+      height: 58px;
       display: grid;
       place-items: center;
-      background: var(--red);
+      flex: 0 0 auto;
+      overflow: hidden;
+      background: #fffaf5;
       color: #fff;
-      border-radius: 50% 50% 46% 46%;
+      border: 1px solid #eadbd2;
+      border-radius: 12px;
       font-family: 'Playfair Display', serif;
       font-size: 22px
     }
 
-    .brand-mark img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit }
+    .brand-mark img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 9px }
 
     .art-card > img { display: block; width: 100%; height: 100%; object-fit: cover }
 
@@ -944,6 +947,8 @@
         font-size: 17px
       }
 
+      .brand-mark { width: 48px; height: 48px }
+
       nav {
         gap: 12px
       }
@@ -1167,7 +1172,7 @@
   <div class="topline"></div>
   <header>
     <div class="wrap" style="display:flex;align-items:center;justify-content:space-between">
-      <a class="brand" href="#inicio" aria-label="Mara Laços e Bordados, início"><span class="brand-mark"><img src="assets-web/mara-logo.jpg" alt=""></span><span
+      <a class="brand" href="#inicio" aria-label="Mara Laços e Bordados, início"><span class="brand-mark"><img src="assets-web/mara-logo.jpg?v=2" alt="Logo Mara Laços e Bordados"></span><span
           class="brand-name">Mara<small>Laços &amp; Bordados</small></span></a>
       <nav aria-label="Navegação principal"><a href="#galeria">Galeria</a><a href="#sobre">Nossa história</a><a
           class="btn small order-link" href="#" target="_blank" rel="noopener">Peça o seu <span
@@ -1286,7 +1291,7 @@
     </section>
     <section class="about" id="sobre">
       <div class="wrap about-grid">
-        <div class="about-art"><img src="assets-web/mara-logo.jpg" alt="Logo bordado da Mara Laços e Bordados"></div>
+        <div class="about-art"><img src="assets-web/mara-logo.jpg?v=2" alt="Logo bordado da Mara Laços e Bordados"></div>
         <div>
           <div class="eyebrow">feito por mãos e coração</div>
           <h2>Oi, eu sou a Mara!</h2>
