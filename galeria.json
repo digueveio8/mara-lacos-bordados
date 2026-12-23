@@ -1,0 +1,11 @@
+{
+  "items": [
+    {"title":"Laço de pontas","description":"Bordado com pequenas rosas e muito carinho","kind":"lacos","image":"assets-web/laco-azul.jpg"},
+    {"title":"Rogai por nós","description":"Bastidor bordado com carinho","kind":"bordados","image":"assets-web/bordado-nossa-senhora.jpg"},
+    {"title":"Laço de pontas terracota","description":"bordado com carinho para você","kind":"lacos","image":"assets-web/laco-bordado.jpg"},
+    {"title":"Laço com nome","description":"Personalizado para presentear alguém especial","kind":"lacos","image":"assets-web/laco-nome.jpg"},
+    {"title":"Tic tac de flores","description":"Flores e pérolas bordadas à mão","kind":"acessorios","image":"assets-web/presilhas-florais.jpg"},
+    {"title":"Alpargatas personalizadas","description":"Bordados florais para deixar cada passo especial","kind":"acessorios","image":"assets-web/alpargatas-personalizadas.jpg"}
+  ]
+}
+
